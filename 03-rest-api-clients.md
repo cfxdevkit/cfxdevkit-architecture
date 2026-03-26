@@ -409,7 +409,7 @@ graph TD
     gen_files --> publish_ci
     stored_specs --> type_check
 
-    style alert fill:#ffcccc,stroke:#cc0000
+    style alert fill:#ffcccc,stroke:#cc0000,color:#1a1a1a
 ```
 
 ### Weekly spec sync workflow

@@ -172,16 +172,16 @@ graph TD
     P3 --> P8
     P7 -.->|"future"| P8
 
-    style P1 fill:#e3f2fd,stroke:#1565C0
-    style P2 fill:#e8f5e9,stroke:#2E7D32
-    style P3 fill:#e8f5e9,stroke:#2E7D32
-    style P4a fill:#fff8e1,stroke:#E65100
-    style P4b fill:#fff8e1,stroke:#E65100
-    style P4c fill:#fff8e1,stroke:#E65100
-    style P5 fill:#fce4ec,stroke:#880E4F
-    style P6 fill:#f3e5f5,stroke:#4A148C
-    style P7 fill:#efebe9,stroke:#3E2723
-    style P8 fill:#f5f5f5,stroke:#9E9E9E,stroke-dasharray:5
+    style P1 fill:#e3f2fd,stroke:#1565C0,color:#1a1a1a
+    style P2 fill:#e8f5e9,stroke:#2E7D32,color:#1a1a1a
+    style P3 fill:#e8f5e9,stroke:#2E7D32,color:#1a1a1a
+    style P4a fill:#fff8e1,stroke:#E65100,color:#1a1a1a
+    style P4b fill:#fff8e1,stroke:#E65100,color:#1a1a1a
+    style P4c fill:#fff8e1,stroke:#E65100,color:#1a1a1a
+    style P5 fill:#fce4ec,stroke:#880E4F,color:#1a1a1a
+    style P6 fill:#f3e5f5,stroke:#4A148C,color:#1a1a1a
+    style P7 fill:#efebe9,stroke:#3E2723,color:#1a1a1a
+    style P8 fill:#f5f5f5,stroke:#9E9E9E,stroke-dasharray:5,color:#1a1a1a
 ```
 
 ---

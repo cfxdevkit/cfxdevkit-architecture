@@ -8,40 +8,48 @@
 
 ```mermaid
 graph TD
+    classDef layer0 fill:#1565C0,color:#ffffff,stroke:#0d47a1,stroke-width:2px
+    classDef layer1 fill:#2E7D32,color:#ffffff,stroke:#1b5e20,stroke-width:2px
+    classDef layer2 fill:#E65100,color:#ffffff,stroke:#bf360c,stroke-width:2px
+    classDef layer3 fill:#880E4F,color:#ffffff,stroke:#560027,stroke-width:2px
+    classDef toolsCls fill:#4A148C,color:#ffffff,stroke:#311b92,stroke-width:2px
+    classDef appsCls fill:#4e342e,color:#ffffff,stroke:#3e2723,stroke-width:1px
+    classDef futureCls fill:#546e7a,color:#ffffff,stroke:#37474f,stroke-width:1px,stroke-dasharray:5
+
     subgraph L0["🔵 Layer 0 — Chain Primitives  (no deps)"]
-        chain["cfxdevkit/chain\n@cfxdevkit/chain"]
+        chain["cfxdevkit/chain\n@cfxdevkit/chain"]:::layer0
     end
 
     subgraph L1["🟢 Layer 1 — Core SDK  (chain only)"]
-        sdk["cfxdevkit/sdk\n@cfxdevkit/sdk · @cfxdevkit/security"]
+        sdk["cfxdevkit/sdk\n@cfxdevkit/sdk · @cfxdevkit/security"]:::layer1
     end
 
     subgraph L2["🟡 Layer 2 — Specialized Services"]
-        contracts["cfxdevkit/contracts-factory\n@cfxdevkit/contracts · @cfxdevkit/protocol"]
-        compiler["cfxdevkit/compiler\n@cfxdevkit/compiler"]
-        rest["cfxdevkit/rest-clients\n@cfxdevkit/confluxscan-core\n@cfxdevkit/confluxscan-espace\n@cfxdevkit/geckoterminal\n@cfxdevkit/defillama"]
-        defi["cfxdevkit/defi\n@cfxdevkit/defi · @cfxdevkit/executor"]
+        contracts["cfxdevkit/contracts-factory\n@cfxdevkit/contracts · @cfxdevkit/protocol"]:::layer2
+        compiler["cfxdevkit/compiler\n@cfxdevkit/compiler"]:::layer2
+        rest["cfxdevkit/rest-clients\n@cfxdevkit/confluxscan-core\n@cfxdevkit/confluxscan-espace\n@cfxdevkit/geckoterminal\n@cfxdevkit/defillama"]:::layer2
+        defi["cfxdevkit/defi\n@cfxdevkit/defi · @cfxdevkit/executor"]:::layer2
     end
 
     subgraph L3["🔴 Layer 3 — UI Integration"]
-        web["cfxdevkit/web\n@cfxdevkit/wallet-connect\n@cfxdevkit/react\n@cfxdevkit/defi-react\n@cfxdevkit/theme"]
+        web["cfxdevkit/web\n@cfxdevkit/wallet-connect\n@cfxdevkit/react\n@cfxdevkit/defi-react\n@cfxdevkit/theme"]:::layer3
     end
 
     subgraph Tools["🟣 Developer Tooling"]
-        devnode["cfxdevkit/devnode\n@cfxdevkit/devnode\n@cfxdevkit/mcp-devnode\ndevkit-ui (internal)"]
-        workspace["cfxdevkit/devkit-workspace\n(template — clone to use)\nVSCode workspace · MCP · devcontainer"]
+        devnode["cfxdevkit/devnode\n@cfxdevkit/devnode\n@cfxdevkit/mcp-devnode\ndevkit-ui (internal)"]:::toolsCls
+        workspace["cfxdevkit/devkit-workspace\n(template — clone to use)\nVSCode workspace · MCP · devcontainer"]:::toolsCls
     end
 
     subgraph Apps["⬛ Applications"]
-        cas["cfxdevkit/cas\n(DeFi automation app)"]
-        chainbrawler["cfxdevkit/chainbrawler\n(on-chain RPG)"]
-        phaser["cfxdevkit/conflux-phaser\n(game template)"]
-        fst["cfxdevkit/full-stack-template\n(educational template)"]
-        privy["cfxdevkit/privy-conflux\n(auth template)"]
+        cas["cfxdevkit/cas\n(DeFi automation app)"]:::appsCls
+        chainbrawler["cfxdevkit/chainbrawler\n(on-chain RPG)"]:::appsCls
+        phaser["cfxdevkit/conflux-phaser\n(game template)"]:::appsCls
+        fst["cfxdevkit/full-stack-template\n(educational template)"]:::appsCls
+        privy["cfxdevkit/privy-conflux\n(auth template)"]:::appsCls
     end
 
     subgraph FutureL3["🔵 Layer 3 — Game (future)"]
-        game["cfxdevkit/game\n@cfxdevkit/game-core\n@cfxdevkit/phaser\n@cfxdevkit/react-phaser"]
+        game["cfxdevkit/game\n@cfxdevkit/game-core\n@cfxdevkit/phaser\n@cfxdevkit/react-phaser"]:::futureCls
     end
 
     chain --> sdk
@@ -67,13 +75,13 @@ graph TD
     game -.->|"future"| chainbrawler
     game -.->|"future"| phaser
 
-    style L0 fill:#e3f2fd,stroke:#1565C0,stroke-width:2px
-    style L1 fill:#e8f5e9,stroke:#2E7D32,stroke-width:2px
-    style L2 fill:#fff8e1,stroke:#E65100,stroke-width:2px
-    style L3 fill:#fce4ec,stroke:#880E4F,stroke-width:2px
-    style Tools fill:#f3e5f5,stroke:#4A148C,stroke-width:2px
-    style Apps fill:#efebe9,stroke:#3E2723,stroke-width:2px
-    style FutureL3 fill:#f5f5f5,stroke:#9E9E9E,stroke-width:1px,stroke-dasharray:5
+    style L0 fill:#e3f2fd,stroke:#1565C0,stroke-width:2px,color:#1a1a1a
+    style L1 fill:#e8f5e9,stroke:#2E7D32,stroke-width:2px,color:#1a1a1a
+    style L2 fill:#fff8e1,stroke:#E65100,stroke-width:2px,color:#1a1a1a
+    style L3 fill:#fce4ec,stroke:#880E4F,stroke-width:2px,color:#1a1a1a
+    style Tools fill:#f3e5f5,stroke:#4A148C,stroke-width:2px,color:#1a1a1a
+    style Apps fill:#efebe9,stroke:#3E2723,stroke-width:2px,color:#1a1a1a
+    style FutureL3 fill:#f5f5f5,stroke:#9E9E9E,stroke-width:1px,stroke-dasharray:5,color:#1a1a1a
 ```
 
 ---
